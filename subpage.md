@@ -1,1 +1,2 @@
 Sub page
+[[./second]]
